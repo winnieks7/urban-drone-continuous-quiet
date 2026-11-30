@@ -1,0 +1,66 @@
+name: Publish checked submission attachments
+on:
+  push:
+    branches: [main]
+    paths: [.github/workflows/publish-submission.yml]
+permissions:
+  contents: write
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - name: Assemble verified archives and publish v1.0.0
+        env:
+          GH_TOKEN: ${{ github.token }}
+          REPO: ${{ github.repository }}
+          REVISION: ${{ github.sha }}
+        run: |
+          python3 - <<'PY'
+          import hashlib, json, os, pathlib, urllib.request
+          repo = os.environ['REPO']
+          assert repo == 'winnieks7/urban-drone-continuous-quiet'
+          version = 'v1.0.0'
+          source_commit = 'a69c89138e8b0a05c00b65e49a564b00eca624ca'
+          base = 'https://api.github.com/repos/' + repo
+          raw = 'https://raw.githubusercontent.com/' + repo + '/' + os.environ['REVISION'] + '/release_payload/'
+          headers = {'Authorization':'Bearer '+os.environ['GH_TOKEN'],
+                     'Accept':'application/vnd.github+json', 'X-GitHub-Api-Version':'2022-11-28',
+                     'User-Agent':'submission-release'}
+          def api(url, method='GET', body=None, binary=False):
+              data=body if binary else (json.dumps(body).encode() if body is not None else None)
+              h=dict(headers)
+              h['Content-Type']='application/octet-stream' if binary else 'application/json'
+              with urllib.request.urlopen(urllib.request.Request(url,data=data,headers=h,method=method),timeout=300) as response:
+                  return json.load(response)
+          with urllib.request.urlopen(raw+'manifest.json',timeout=60) as response:
+              manifest=json.load(response)
+          assert {item['name'] for item in manifest} == {'Code_and_Data.zip','Figures.zip','SHA256SUMS.txt'}
+          for item in manifest:
+              target=pathlib.Path(item['name'])
+              with target.open('wb') as output:
+                  for part in item['parts']:
+                      assert '/' not in part and '..' not in part
+                      with urllib.request.urlopen(raw+part,timeout=180) as response:
+                          while block:=response.read(1024*1024): output.write(block)
+              assert target.stat().st_size == item['size']
+              assert hashlib.sha256(target.read_bytes()).hexdigest() == item['sha256']
+              print('Verified',item['name'],item['size'],flush=True)
+          release=api(base+'/releases/462819073')
+          assert release['tag_name']==version
+          assert release['draft'], 'An already published release is not overwritten.'
+          existing={a['name']:a for a in release['assets']}
+          for item in manifest:
+              if item['name'] in existing:
+                  assert existing[item['name']].get('digest')=='sha256:'+item['sha256']
+                  continue
+              asset=api(release['upload_url'].split('{')[0]+'?name='+item['name'],
+                        'POST',pathlib.Path(item['name']).read_bytes(),True)
+              assert asset['size']==item['size'] and asset['state']=='uploaded'
+              assert asset.get('digest')=='sha256:'+item['sha256']
+              print('Uploaded',item['name'],flush=True)
+          release=api(base+'/releases/462819073','PATCH',
+                      {'target_commitish':source_commit,'draft':False,'prerelease':False,'make_latest':'true'})
+          assert not release['draft']
+          print('Published',release['html_url'],flush=True)
+          PY

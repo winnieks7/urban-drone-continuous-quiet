@@ -1,0 +1,39 @@
+[
+  {
+    "name": "Code_and_Data.zip",
+    "parts": [
+      "Code_and_Data.zip.part00",
+      "Code_and_Data.zip.part01",
+      "Code_and_Data.zip.part02",
+      "Code_and_Data.zip.part03",
+      "Code_and_Data.zip.part04",
+      "Code_and_Data.zip.part05",
+      "Code_and_Data.zip.part06",
+      "Code_and_Data.zip.part07",
+      "Code_and_Data.zip.part08",
+      "Code_and_Data.zip.part09",
+      "Code_and_Data.zip.part10",
+      "Code_and_Data.zip.part11",
+      "Code_and_Data.zip.part12",
+      "Code_and_Data.zip.part13"
+    ],
+    "size": 115868198,
+    "sha256": "2712de8f1272eefa9803482f67636b34ce59cbba9bbb06f253e50b0e7d390ace"
+  },
+  {
+    "name": "Figures.zip",
+    "parts": [
+      "Figures.zip.part00"
+    ],
+    "size": 6027594,
+    "sha256": "7371ea225140cb290c80fa91296407834b7dc82fc7970692fc6dd68e16773987"
+  },
+  {
+    "name": "SHA256SUMS.txt",
+    "parts": [
+      "SHA256SUMS.txt.part00"
+    ],
+    "size": 162,
+    "sha256": "63da86aa60b8ac07b45604d4290a80be945ff4b219f45e827b51331e606bc0d3"
+  }
+]
