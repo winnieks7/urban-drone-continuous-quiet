@@ -1,0 +1,6 @@
+tile,district,district_zh,area_m2,share,contains_centre
+L,Putuo,普陀区,130506.60365607266,0.03262665091401817,False
+L,Changning,长宁区,3667.8082776296983,0.0009169520694074245,False
+L,Jiading,嘉定区,3865825.5880662976,0.9664563970165744,True
+M,Pudong New Area,浦东新区,4000000.0,1.0,True
+H,Pudong New Area,浦东新区,4000000.0,1.0,True

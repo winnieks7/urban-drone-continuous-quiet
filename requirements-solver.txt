@@ -1,0 +1,3 @@
+# Historical optimization environment: CPython 3.12.14
+numpy==2.5.3
+scipy==1.18.1

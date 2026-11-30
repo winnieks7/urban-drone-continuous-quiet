@@ -1,0 +1,11 @@
+parameter,theta,rho,q,full,excluded,unresolved,singleton_blocked_customers
+nominal,45.0,1.05,180,29,2,5,0
+nominal,45.0,1.05,360,12,20,4,42
+threshold42,42.0,1.05,180,23,3,10,0
+threshold42,42.0,1.05,360,10,22,4,65
+threshold48,48.0,1.05,180,29,2,5,0
+threshold48,48.0,1.05,360,13,17,6,37
+budget110,45.0,1.1,180,29,1,6,0
+budget110,45.0,1.1,360,12,17,7,42
+budget120,45.0,1.2,180,29,1,6,0
+budget120,45.0,1.2,360,12,17,7,42

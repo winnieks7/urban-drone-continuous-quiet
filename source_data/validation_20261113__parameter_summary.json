@@ -1,0 +1,109 @@
+{
+  "groups": 36,
+  "settings": 390,
+  "customer_records": 315,
+  "checked_full_schedules": 217,
+  "milp_calls": 74,
+  "aggregate": [
+    {
+      "parameter": "nominal",
+      "theta": 45.0,
+      "rho": 1.05,
+      "q": 180,
+      "full": 29,
+      "excluded": 2,
+      "unresolved": 5,
+      "singleton_blocked_customers": 0
+    },
+    {
+      "parameter": "nominal",
+      "theta": 45.0,
+      "rho": 1.05,
+      "q": 360,
+      "full": 12,
+      "excluded": 20,
+      "unresolved": 4,
+      "singleton_blocked_customers": 42
+    },
+    {
+      "parameter": "threshold42",
+      "theta": 42.0,
+      "rho": 1.05,
+      "q": 180,
+      "full": 23,
+      "excluded": 3,
+      "unresolved": 10,
+      "singleton_blocked_customers": 0
+    },
+    {
+      "parameter": "threshold42",
+      "theta": 42.0,
+      "rho": 1.05,
+      "q": 360,
+      "full": 10,
+      "excluded": 22,
+      "unresolved": 4,
+      "singleton_blocked_customers": 65
+    },
+    {
+      "parameter": "threshold48",
+      "theta": 48.0,
+      "rho": 1.05,
+      "q": 180,
+      "full": 29,
+      "excluded": 2,
+      "unresolved": 5,
+      "singleton_blocked_customers": 0
+    },
+    {
+      "parameter": "threshold48",
+      "theta": 48.0,
+      "rho": 1.05,
+      "q": 360,
+      "full": 13,
+      "excluded": 17,
+      "unresolved": 6,
+      "singleton_blocked_customers": 37
+    },
+    {
+      "parameter": "budget110",
+      "theta": 45.0,
+      "rho": 1.1,
+      "q": 180,
+      "full": 29,
+      "excluded": 1,
+      "unresolved": 6,
+      "singleton_blocked_customers": 0
+    },
+    {
+      "parameter": "budget110",
+      "theta": 45.0,
+      "rho": 1.1,
+      "q": 360,
+      "full": 12,
+      "excluded": 17,
+      "unresolved": 7,
+      "singleton_blocked_customers": 42
+    },
+    {
+      "parameter": "budget120",
+      "theta": 45.0,
+      "rho": 1.2,
+      "q": 180,
+      "full": 29,
+      "excluded": 1,
+      "unresolved": 6,
+      "singleton_blocked_customers": 0
+    },
+    {
+      "parameter": "budget120",
+      "theta": 45.0,
+      "rho": 1.2,
+      "q": 360,
+      "full": 12,
+      "excluded": 17,
+      "unresolved": 7,
+      "singleton_blocked_customers": 42
+    }
+  ]
+}

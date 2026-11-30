@@ -1,0 +1,116 @@
+[
+  {
+    "source_url": "https://api.figshare.com/v2/articles/22133411/versions/3",
+    "checked_on": "2026-11-30",
+    "metadata": {
+      "title": "DroneNoise Database",
+      "authors": [
+        {
+          "id": 14625986,
+          "full_name": "Carlos Ramos Romero",
+          "first_name": "Carlos",
+          "last_name": "Ramos Romero",
+          "is_active": true,
+          "url_name": "Carlos_Ramos_Romero",
+          "orcid_id": ""
+        },
+        {
+          "id": 8080325,
+          "full_name": "Antonio Jose Torija Martinez",
+          "first_name": "Antonio Jose",
+          "last_name": "Torija Martinez",
+          "is_active": true,
+          "url_name": "Antonio_Jose_Torija_Martinez",
+          "orcid_id": ""
+        },
+        {
+          "id": 14657092,
+          "full_name": "Nathan Green",
+          "first_name": "Nathan",
+          "last_name": "Green",
+          "is_active": false,
+          "url_name": "_",
+          "orcid_id": ""
+        },
+        {
+          "id": 14657094,
+          "full_name": "César Asensio",
+          "first_name": "César",
+          "last_name": "Asensio",
+          "is_active": false,
+          "url_name": "_",
+          "orcid_id": "0000-0003-3265-3244"
+        }
+      ],
+      "license": {
+        "value": 1,
+        "name": "CC BY 4.0",
+        "url": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "doi": "10.17866/rd.salford.22133411.v3",
+      "url_public_html": "https://salford.figshare.com/articles/dataset/DroneNoise_Database/22133411/3"
+    }
+  },
+  {
+    "source_url": "https://api.figshare.com/v2/articles/27992417/versions/2",
+    "checked_on": "2026-11-30",
+    "metadata": {
+      "title": "CMAB-The World's First National-Scale Multi-Attribute Building Dataset",
+      "authors": [
+        {
+          "id": 20402873,
+          "full_name": "Yecheng Zhang",
+          "first_name": "Yecheng",
+          "last_name": "Zhang",
+          "is_active": true,
+          "url_name": "Yecheng_Zhang",
+          "orcid_id": "0000-0002-4151-2737"
+        },
+        {
+          "id": 9433532,
+          "full_name": "Huimin  Zhao",
+          "first_name": "Huimin",
+          "last_name": "Zhao",
+          "is_active": false,
+          "url_name": "_",
+          "orcid_id": ""
+        },
+        {
+          "id": 568995,
+          "full_name": "Ying Long",
+          "first_name": "Ying",
+          "last_name": "Long",
+          "is_active": false,
+          "url_name": "_",
+          "orcid_id": ""
+        }
+      ],
+      "license": {
+        "value": 1,
+        "name": "CC BY 4.0",
+        "url": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "doi": "10.6084/m9.figshare.27992417.v2",
+      "url_public_html": "https://figshare.com/articles/dataset/CMAB-The_World_s_First_National-Scale_Multi-Attribute_Building_Dataset/27992417/2"
+    }
+  },
+  {
+    "source_url": "https://huggingface.co/api/datasets/Cainiao-AI/LaDe",
+    "checked_on": "2026-11-30",
+    "metadata": {
+      "cardData": {
+        "license": "apache-2.0",
+        "tags": [
+          "Logistics",
+          "Last-mile Delivery",
+          "Spatial-Temporal",
+          "Graph"
+        ],
+        "size_categories": [
+          "10M<n<100M"
+        ]
+      },
+      "sha": "be2cec02775cafc8d52230303f32134382bcc50b"
+    }
+  }
+]

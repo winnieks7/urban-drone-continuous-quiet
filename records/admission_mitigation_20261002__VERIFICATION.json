@@ -1,0 +1,19 @@
+{
+  "passed": true,
+  "groups": 36,
+  "arms": 432,
+  "customers": 315,
+  "actual_milp_calls": 242,
+  "schedule_checks": 673,
+  "frozen_files_checked": 210,
+  "frozen_files_unchanged": true,
+  "nominal_equivalent_models": 108,
+  "exhaustive_fixture_configurations": 48,
+  "complete_partitions": true,
+  "fixed_customers": true,
+  "common_physical_catalogue": true,
+  "absolute_nominal_exposure_anchors": true,
+  "bound_arithmetic_and_sources_verified": true,
+  "schedules_independently_reconstructed": true,
+  "solver_optimality_independently_proved": false
+}

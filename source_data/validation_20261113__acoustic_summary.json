@@ -1,0 +1,39 @@
+{
+  "event_summaries": [
+    {
+      "event": 4,
+      "channels": 9,
+      "median_abs_sel_error_db": 0.5604772681687535,
+      "max_abs_sel_error_db": 1.079494898929653,
+      "median_abs_peak_error_db": 1.4269082819489114,
+      "max_abs_peak_error_db": 2.3193853252578407,
+      "median_abs_duration_error_45_s": 0.5,
+      "max_abs_duration_error_45_s": 1.0,
+      "median_abs_duration_error_50_s": 0.5999999999999996,
+      "max_abs_duration_error_50_s": 0.7999999999999998,
+      "median_abs_duration_error_55_s": 0.10000000000000009,
+      "max_abs_duration_error_55_s": 0.2999999999999998
+    },
+    {
+      "event": 5,
+      "channels": 9,
+      "median_abs_sel_error_db": 0.680417859917668,
+      "max_abs_sel_error_db": 1.0136538032324154,
+      "median_abs_peak_error_db": 1.346577703732521,
+      "max_abs_peak_error_db": 2.4601988437855624,
+      "median_abs_duration_error_45_s": 0.39999999999999947,
+      "max_abs_duration_error_45_s": 0.7999999999999998,
+      "median_abs_duration_error_50_s": 0.1999999999999993,
+      "max_abs_duration_error_50_s": 0.5,
+      "median_abs_duration_error_55_s": 0.09999999999999987,
+      "max_abs_duration_error_55_s": 0.19999999999999996
+    }
+  ],
+  "independent_events": 2,
+  "correlated_channels_per_event": 9,
+  "refitted": false,
+  "height_m": 10,
+  "speed_mps": 15,
+  "K": 0.3766760827268538,
+  "beta": 1.75
+}

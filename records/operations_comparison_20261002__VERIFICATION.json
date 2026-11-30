@@ -1,0 +1,14 @@
+{
+  "passed": true,
+  "primary_frozen_files": 95,
+  "extension_frozen_files": 4,
+  "source_results": 72,
+  "model_settings": 1296,
+  "raw_milp_calls": 1614,
+  "analytic_returns": 28,
+  "geometry_checks": 969,
+  "primary_failures": 0,
+  "extension_failures": 0,
+  "witness_identities_and_bounds_checked": true,
+  "scope": "Automated consistency and geometry checks; not a fresh-agent review"
+}

@@ -1,0 +1,7 @@
+index,environment,seed,regime,condition,target,removed_lower,removed_upper,removed_fraction_pct
+43,road_east,802,finite_burst,q6_r32,7,1,1,14.285714285714286
+91,road_shortcuts_west,804,finite_burst,q6_r32,6,1,1,16.666666666666668
+93,road_shortcuts_west,804,periodic_burst,q6_r32,6,1,1,16.666666666666668
+145,road_west_fleet4,801,finite_burst,q6_r32,6,2,2,33.333333333333336
+162,road_west_fleet4,804,finite_burst,q6_r8,4,1,1,25.0
+163,road_west_fleet4,804,finite_burst,q6_r32,4,1,1,25.0

@@ -1,0 +1,9 @@
+q,variant,original_full,proved_restorations_initial,proved_restorations_extended,restoration_groups,newly_proved_groups,nominal_still_unresolved_full_groups
+180,nominal,35,0,0,,,
+180,fleet3,36,1,1,30,,
+180,quiet3db,35,0,0,,,
+180,combined,36,1,1,30,,
+360,nominal,18,0,0,,,
+360,fleet3,20,1,2,0;9,9,
+360,quiet3db,22,0,3,7;9;11,7;9;11,5
+360,combined,24,2,5,0;7;9;11;35,7;9;11,5

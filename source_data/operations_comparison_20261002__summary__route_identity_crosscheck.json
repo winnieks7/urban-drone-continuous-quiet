@@ -1,0 +1,140 @@
+{
+  "pairs": [
+    {
+      "group": 1,
+      "allowance": 60,
+      "q": 360,
+      "same_routes": true
+    },
+    {
+      "group": 3,
+      "allowance": 60,
+      "q": 360,
+      "same_routes": true
+    },
+    {
+      "group": 4,
+      "allowance": 60,
+      "q": 360,
+      "same_routes": true
+    },
+    {
+      "group": 5,
+      "allowance": 60,
+      "q": 180,
+      "same_routes": true
+    },
+    {
+      "group": 7,
+      "allowance": 60,
+      "q": 180,
+      "same_routes": true
+    },
+    {
+      "group": 8,
+      "allowance": 60,
+      "q": 360,
+      "same_routes": true
+    },
+    {
+      "group": 11,
+      "allowance": 60,
+      "q": 180,
+      "same_routes": true
+    },
+    {
+      "group": 13,
+      "allowance": 60,
+      "q": 180,
+      "same_routes": true
+    },
+    {
+      "group": 14,
+      "allowance": 60,
+      "q": 360,
+      "same_routes": true
+    },
+    {
+      "group": 15,
+      "allowance": 60,
+      "q": 180,
+      "same_routes": true
+    },
+    {
+      "group": 17,
+      "allowance": 60,
+      "q": 180,
+      "same_routes": true
+    },
+    {
+      "group": 22,
+      "allowance": 60,
+      "q": 360,
+      "same_routes": true
+    },
+    {
+      "group": 24,
+      "allowance": 60,
+      "q": 180,
+      "same_routes": true
+    },
+    {
+      "group": 25,
+      "allowance": 60,
+      "q": 360,
+      "same_routes": true
+    },
+    {
+      "group": 27,
+      "allowance": 60,
+      "q": 360,
+      "same_routes": true
+    },
+    {
+      "group": 28,
+      "allowance": 60,
+      "q": 180,
+      "same_routes": true
+    },
+    {
+      "group": 29,
+      "allowance": 60,
+      "q": 360,
+      "same_routes": true
+    },
+    {
+      "group": 31,
+      "allowance": 60,
+      "q": 360,
+      "same_routes": true
+    },
+    {
+      "group": 32,
+      "allowance": 60,
+      "q": 180,
+      "same_routes": true
+    }
+  ],
+  "same_routes_groups": [
+    1,
+    3,
+    4,
+    5,
+    7,
+    8,
+    11,
+    13,
+    14,
+    15,
+    17,
+    22,
+    24,
+    25,
+    27,
+    28,
+    29,
+    31,
+    32
+  ],
+  "exposure_only_groups": []
+}

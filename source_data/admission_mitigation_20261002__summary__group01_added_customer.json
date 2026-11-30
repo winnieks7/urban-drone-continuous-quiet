@@ -1,0 +1,318 @@
+{
+  "group": 1,
+  "added_customer": 11,
+  "original_A": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    9,
+    10
+  ],
+  "new_A": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    9,
+    10,
+    11
+  ],
+  "rows": [
+    {
+      "variant": "nominal",
+      "option": 295,
+      "route": 0,
+      "departure": 360,
+      "quiet": 357.5,
+      "peak": 48.40533102650877,
+      "padded360": false
+    },
+    {
+      "variant": "nominal",
+      "option": 296,
+      "route": 0,
+      "departure": 390,
+      "quiet": 357.5,
+      "peak": 48.40533102650877,
+      "padded360": false
+    },
+    {
+      "variant": "nominal",
+      "option": 297,
+      "route": 0,
+      "departure": 420,
+      "quiet": 357.5,
+      "peak": 48.40533102650877,
+      "padded360": false
+    },
+    {
+      "variant": "nominal",
+      "option": 298,
+      "route": 0,
+      "departure": 450,
+      "quiet": 357.5,
+      "peak": 48.40533102650877,
+      "padded360": false
+    },
+    {
+      "variant": "nominal",
+      "option": 299,
+      "route": 0,
+      "departure": 480,
+      "quiet": 357.5,
+      "peak": 48.40533102650877,
+      "padded360": false
+    },
+    {
+      "variant": "nominal",
+      "option": 300,
+      "route": 0,
+      "departure": 510,
+      "quiet": 357.5,
+      "peak": 48.40533102650877,
+      "padded360": false
+    },
+    {
+      "variant": "nominal",
+      "option": 301,
+      "route": 0,
+      "departure": 540,
+      "quiet": 357.5,
+      "peak": 48.40533102650877,
+      "padded360": false
+    },
+    {
+      "variant": "nominal",
+      "option": 302,
+      "route": 0,
+      "departure": 570,
+      "quiet": 357.5,
+      "peak": 48.40533102650877,
+      "padded360": false
+    },
+    {
+      "variant": "nominal",
+      "option": 303,
+      "route": 0,
+      "departure": 600,
+      "quiet": 357.5,
+      "peak": 48.40533102650877,
+      "padded360": false
+    },
+    {
+      "variant": "nominal",
+      "option": 304,
+      "route": 0,
+      "departure": 630,
+      "quiet": 357.5,
+      "peak": 48.40533102650877,
+      "padded360": false
+    },
+    {
+      "variant": "nominal",
+      "option": 305,
+      "route": 0,
+      "departure": 660,
+      "quiet": 357.5,
+      "peak": 48.40533102650877,
+      "padded360": false
+    },
+    {
+      "variant": "nominal",
+      "option": 306,
+      "route": 0,
+      "departure": 690,
+      "quiet": 357.5,
+      "peak": 48.40533102650877,
+      "padded360": false
+    },
+    {
+      "variant": "nominal",
+      "option": 307,
+      "route": 0,
+      "departure": 720,
+      "quiet": 357.5,
+      "peak": 48.40533102650877,
+      "padded360": false
+    },
+    {
+      "variant": "nominal",
+      "option": 308,
+      "route": 0,
+      "departure": 750,
+      "quiet": 357.5,
+      "peak": 48.40533102650877,
+      "padded360": false
+    },
+    {
+      "variant": "nominal",
+      "option": 309,
+      "route": 0,
+      "departure": 780,
+      "quiet": 357.5,
+      "peak": 48.40533102650877,
+      "padded360": false
+    },
+    {
+      "variant": "nominal",
+      "option": 310,
+      "route": 0,
+      "departure": 810,
+      "quiet": 357.5,
+      "peak": 48.40533102650877,
+      "padded360": false
+    },
+    {
+      "variant": "quiet3db",
+      "option": 295,
+      "route": 0,
+      "departure": 360,
+      "quiet": 395.0,
+      "peak": 45.40533102650876,
+      "padded360": true
+    },
+    {
+      "variant": "quiet3db",
+      "option": 296,
+      "route": 0,
+      "departure": 390,
+      "quiet": 395.0,
+      "peak": 45.40533102650876,
+      "padded360": true
+    },
+    {
+      "variant": "quiet3db",
+      "option": 297,
+      "route": 0,
+      "departure": 420,
+      "quiet": 395.0,
+      "peak": 45.40533102650876,
+      "padded360": true
+    },
+    {
+      "variant": "quiet3db",
+      "option": 298,
+      "route": 0,
+      "departure": 450,
+      "quiet": 395.0,
+      "peak": 45.40533102650876,
+      "padded360": true
+    },
+    {
+      "variant": "quiet3db",
+      "option": 299,
+      "route": 0,
+      "departure": 480,
+      "quiet": 395.0,
+      "peak": 45.40533102650876,
+      "padded360": true
+    },
+    {
+      "variant": "quiet3db",
+      "option": 300,
+      "route": 0,
+      "departure": 510,
+      "quiet": 395.0,
+      "peak": 45.40533102650876,
+      "padded360": true
+    },
+    {
+      "variant": "quiet3db",
+      "option": 301,
+      "route": 0,
+      "departure": 540,
+      "quiet": 395.0,
+      "peak": 45.40533102650876,
+      "padded360": true
+    },
+    {
+      "variant": "quiet3db",
+      "option": 302,
+      "route": 0,
+      "departure": 570,
+      "quiet": 395.0,
+      "peak": 45.40533102650876,
+      "padded360": true
+    },
+    {
+      "variant": "quiet3db",
+      "option": 303,
+      "route": 0,
+      "departure": 600,
+      "quiet": 395.0,
+      "peak": 45.40533102650876,
+      "padded360": true
+    },
+    {
+      "variant": "quiet3db",
+      "option": 304,
+      "route": 0,
+      "departure": 630,
+      "quiet": 395.0,
+      "peak": 45.40533102650876,
+      "padded360": true
+    },
+    {
+      "variant": "quiet3db",
+      "option": 305,
+      "route": 0,
+      "departure": 660,
+      "quiet": 395.0,
+      "peak": 45.40533102650876,
+      "padded360": true
+    },
+    {
+      "variant": "quiet3db",
+      "option": 306,
+      "route": 0,
+      "departure": 690,
+      "quiet": 395.0,
+      "peak": 45.40533102650876,
+      "padded360": true
+    },
+    {
+      "variant": "quiet3db",
+      "option": 307,
+      "route": 0,
+      "departure": 720,
+      "quiet": 395.0,
+      "peak": 45.40533102650876,
+      "padded360": true
+    },
+    {
+      "variant": "quiet3db",
+      "option": 308,
+      "route": 0,
+      "departure": 750,
+      "quiet": 395.0,
+      "peak": 45.40533102650876,
+      "padded360": true
+    },
+    {
+      "variant": "quiet3db",
+      "option": 309,
+      "route": 0,
+      "departure": 780,
+      "quiet": 395.0,
+      "peak": 45.40533102650876,
+      "padded360": true
+    },
+    {
+      "variant": "quiet3db",
+      "option": 310,
+      "route": 0,
+      "departure": 810,
+      "quiet": 395.0,
+      "peak": 45.40533102650876,
+      "padded360": true
+    }
+  ],
+  "selection": "the complete source-only-full / fleet-only-excluded contrast at q360"
+}

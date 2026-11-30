@@ -1,0 +1,5 @@
+# Additional event reproduction: Python 3.11.5
+numpy==1.26.4
+scipy==1.17.1
+matplotlib==3.7.2
+openpyxl==3.1.5

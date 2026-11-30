@@ -1,0 +1,6 @@
+# Historical plotting environment: CPython 3.11.5; use a separate environment.
+numpy==1.26.4
+scipy==1.17.1
+matplotlib==3.7.2
+shapely==2.0.2
+pyproj==3.6.1
